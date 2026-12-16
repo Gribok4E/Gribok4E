@@ -1,16 +1,24 @@
-## Hi there 👋
+# Glib Tereshchenko
 
-<!--
-**Gribok4E/Gribok4E** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior .NET Engineer / Tech Lead. 8+ years building backend systems in C# and .NET on Azure and AWS. Now I build LLM features (Claude API, RAG, streaming chat) inside enterprise .NET products.
 
-Here are some ideas to get you started:
+Based in Nitra, Slovakia (CET).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+| Area | Tools |
+|---|---|
+| Backend | C#, .NET 8, ASP.NET Core, EF Core, Dapper |
+| Architecture | Microservices, event-driven systems, monolith migration |
+| Cloud | Azure (Functions, Blob Storage, Cosmos DB), AWS (Lambda, SQS, SNS, ECS, S3) |
+| Data | SQL Server, PostgreSQL, DynamoDB, Redis |
+| AI | Claude API, RAG, prompt engineering |
+| Delivery | Docker, Kubernetes, CI/CD, xUnit |
+
+## Background
+
+PhD in Computer Science. Senior Lecturer in Software Engineering at Kharkiv National University of Radio Electronics.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/glib-tereshchenko/)
