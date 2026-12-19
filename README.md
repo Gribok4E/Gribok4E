@@ -16,7 +16,7 @@ Based in Nitra, Slovakia (CET).
 
 | Area | Tools |
 |---|---|
-| Backend | C#, .NET 8, ASP.NET Core, EF Core, Dapper |
+| Backend | C#, .NET 8 (production), .NET 10 (public samples) |
 | Architecture | Microservices, event-driven systems, monolith migration |
 | Cloud | Azure (Functions, Blob Storage, Cosmos DB), AWS (Lambda, SQS, SNS, ECS, S3) |
 | Data | SQL Server, PostgreSQL, DynamoDB, Redis |
