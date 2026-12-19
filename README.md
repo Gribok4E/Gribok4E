@@ -4,6 +4,14 @@ Senior .NET Engineer / Tech Lead. 8+ years building backend systems in C# and .N
 
 Based in Nitra, Slovakia (CET).
 
+## Projects
+
+- [strangler-dotnet](https://github.com/Gribok4E/strangler-dotnet) shows how to move invoice traffic to a new service and roll back without losing payments.
+- [order-events-aws](https://github.com/Gribok4E/order-events-aws) shows how a transactional outbox and DynamoDB conditions handle repeat deliveries.
+- [mcp-sqlserver-dotnet](https://github.com/Gribok4E/mcp-sqlserver-dotnet) exposes read-only SQL Server tools with query validation and audit logs.
+- [rag-chat-dotnet](https://github.com/Gribok4E/rag-chat-dotnet) retrieves document passages with pgvector and streams answers with citations.
+- [claude-forge](https://github.com/Gribok4E/claude-forge) is a Claude Code plugin that tracks approvals and test results across development tasks.
+
 ## Stack
 
 | Area | Tools |
